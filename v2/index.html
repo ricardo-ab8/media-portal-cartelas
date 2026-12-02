@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Media Portal · Vídeo institucional v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#05070D;--camada:#14273F;--card:#0C121F;--fluxo:#6BA4EC;--arquivo:#D9541E;--prova:#F1F2F5;--txt:#F1F2F5;--mu:#9aa6ba;--linha:#1c2c44;--ok:#2FBF71;--adapt:#E0A43A}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--fundo);color:var(--txt);font:16px/1.6 Inter,system-ui,sans-serif;padding:0 16px 80px}
+.wrap{max-width:1080px;margin:0 auto}
+a{color:var(--fluxo)}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.15;margin:0}
+.kick{font:500 12px/1 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--fluxo)}
+header{padding:56px 0 28px;border-bottom:1px solid var(--linha)}
+header h1{font-size:clamp(30px,5vw,48px);margin:14px 0 12px}
+header h1 em{font-style:normal;color:var(--arquivo)}
+header p{color:var(--mu);max-width:720px;margin:0}
+.meta{margin-top:18px;font:500 13px "JetBrains Mono",monospace;color:var(--mu)}
+section{padding:44px 0 8px}
+section>h2{font-size:clamp(22px,3.4vw,30px);margin:10px 0 8px}
+section>p.lead{color:var(--mu);max-width:760px;margin:0 0 22px}
+.video{background:#000;border-radius:16px;overflow:hidden;border:1px solid var(--linha)}
+.video video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.nota{font-size:14px;color:var(--mu);margin-top:10px}
+.check{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.col{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:18px 18px 8px}
+.col h3{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
+.item{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--linha);font-size:15px}
+.item:first-of-type{border-top:0}
+.tag{flex:0 0 auto;font:600 11px/1 "JetBrains Mono",monospace;letter-spacing:.06em;padding:5px 7px;border-radius:6px;margin-top:2px;text-transform:uppercase}
+.t-ok{background:rgba(47,191,113,.14);color:var(--ok)}
+.t-ad{background:rgba(224,164,58,.14);color:var(--adapt)}
+.t-voce{background:rgba(107,164,236,.14);color:var(--fluxo)}
+.bloco{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;align-items:start;background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:20px;margin-bottom:16px}
+@media(max-width:760px){.bloco{grid-template-columns:1fr}}
+.bloco img{width:100%;border-radius:10px;display:block}
+.bloco .imgs{display:grid;gap:10px}
+.bloco .imgs.duas{grid-template-columns:1fr 1fr}
+.bloco h3{font-size:19px;margin-bottom:10px}
+.pediu{font-size:14px;color:var(--mu);border-left:3px solid var(--camada);padding:2px 0 2px 12px;margin:0 0 12px}
+.pediu b{color:var(--txt);font-weight:600}
+.bloco ul{margin:0;padding-left:18px}
+.bloco li{margin:6px 0}
+.bloco li b{color:var(--arquivo);font-weight:600}
+.paleta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.cor{display:flex;align-items:center;gap:8px;font:500 12px "JetBrains Mono",monospace;color:var(--mu);background:#081020;border:1px solid var(--linha);border-radius:8px;padding:6px 9px}
+.cor i{width:16px;height:16px;border-radius:4px;display:inline-block;border:1px solid #ffffff22}
+.tabela{width:100%;border-collapse:collapse;font-size:15px}
+.tabela-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--linha);border-radius:14px}
+.tabela th,.tabela td{text-align:left;padding:11px 14px;border-top:1px solid var(--linha);vertical-align:top}
+.tabela thead th{border-top:0;font:600 12px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mu)}
+.tabela td.n{font:500 14px "JetBrains Mono",monospace;white-space:nowrap}
+.cenas{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.cena{background:var(--card);border:1px solid var(--linha);border-radius:12px;overflow:hidden}
+.cena img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.cena div{padding:9px 12px 11px;font-size:14px}
+.cena b{font:600 12px "JetBrains Mono",monospace;color:var(--arquivo);margin-right:6px}
+.cena span{color:var(--mu)}
+.pend{background:linear-gradient(135deg,#0d1a2e,#0C121F);border:1px solid #23406a;border-radius:16px;padding:20px 22px}
+.pend li{margin:8px 0}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--linha);color:var(--mu);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+ <div class="kick">Vídeo institucional · Media Portal · v2</div>
+ <h1>Suas notas viraram a <em>v2</em> do vídeo</h1>
+ <p>Bruno, segui a sua ordem de prioridade: uma paleta só, a fita refeita com perda real, o sinal com a geometria do símbolo, o logo oficial e o gol de 1998 atravessando as seis etapas. Abaixo está o que mudou em cada ponto das suas notas de 19/11, com o quadro correspondente.</p>
+ <div class="meta">Ricardo · 24/11/2026 · resposta às “Notas do Bruno · v1”</div>
+</header>
+
+<section>
+ <div class="kick">O vídeo</div>
+ <h2>Prévia da v2 · 55 s</h2>
+ <div class="video"><video controls preload="metadata" poster="v2/img/F01.jpg" src="media-portal-institucional-v2-previa.mp4"><track kind="subtitles" srclang="pt" label="Português" src="media-portal-institucional-v2-previa.srt"></video></div>
+ <p class="nota">Prévia em resolução reduzida para revisão. O master sai em 4K (3840×2160, 30 fps), com legenda .srt e capa. A v1 continua disponível em <a href="../v1/">v1/</a>.</p>
+</section>
+
+<section>
+ <div class="kick">Checklist da v2</div>
+ <h2>A sua lista, item por item</h2>
+ <p class="lead"><span class="tag t-ok">feito</span> como você pediu · <span class="tag t-ad">adaptado</span> resolvido de outro jeito, explicado abaixo · <span class="tag t-voce">com você</span> depende de uma definição sua</p>
+ <div class="check">
+  <div class="col"><h3>Precisa</h3>
+   <div class="item"><span class="tag t-ok">feito</span>Uma paleta só, a do manual</div>
+   <div class="item"><span class="tag t-ok">feito</span>Cena da fita refeita, com perda real</div>
+   <div class="item"><span class="tag t-ok">feito</span>Sinal com a geometria do símbolo</div>
+   <div class="item"><span class="tag t-ok">feito</span>Logo oficial, sem girar nem inclinar</div>
+   <div class="item"><span class="tag t-ok">feito</span>Título e legenda dizendo o mesmo</div>
+  </div>
+  <div class="col"><h3>Deveria</h3>
+   <div class="item"><span class="tag t-ok">feito</span>O gol de 1998 nas seis etapas</div>
+   <div class="item"><span class="tag t-ad">adaptado</span>Ícones da MP no lugar dos 3D: as cenas genéricas viraram filmagem e interface; ícones de linha do site não entraram</div>
+   <div class="item"><span class="tag t-ok">feito</span>Pulso do sinal como transição</div>
+   <div class="item"><span class="tag t-voce">com você</span>Números enxutos e logos reais (falta a autorização dos logos)</div>
+   <div class="item"><span class="tag t-ok">feito</span>Som com a assinatura do pulso</div>
+  </div>
+  <div class="col"><h3>Se der</h3>
+   <div class="item"><span class="tag t-ok">feito</span>Scanlines e ruído só no ato do problema</div>
+   <div class="item"><span class="tag t-ok">feito</span>Padrão gráfico atrás dos números</div>
+   <div class="item"><span class="tag t-ok">feito</span>Pontos da jornada no fechamento</div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="kick">01 · Cor</div>
+ <h2>A etapa muda pela luz, não pela paleta</h2>
+ <div class="bloco">
+  <div>
+   <p class="pediu"><b>Você pediu:</b> azul-marinho, preto-azulado e laranja em todas as cenas; o laranja como o arquivo que o olho segue; antes e depois pela textura.</p>
+   <ul>
+    <li>As seis cores por etapa saíram. Todas as cenas usam só a paleta do manual:</li>
+   </ul>
+   <div class="paleta">
+    <span class="cor"><i style="background:#05070D"></i>Fundo #05070D</span><span class="cor"><i style="background:#14273F"></i>Camadas #14273F</span><span class="cor"><i style="background:#0C121F"></i>Cards #0C121F</span>
+    <span class="cor"><i style="background:#6BA4EC"></i>Fluxo #6BA4EC</span><span class="cor"><i style="background:#D9541E"></i>O arquivo #D9541E</span><span class="cor"><i style="background:#F1F2F5"></i>Prova #F1F2F5</span>
+   </div>
+   <ul>
+    <li>Os fundos filmados receberam uma camada de cor da marca, para nenhuma cena puxar outra cor.</li>
+    <li><b>O laranja é o arquivo:</b> um ponto laranja corre pela régua das etapas, levando a etiqueta <code>final_1998_gol.mp4</code>.</li>
+    <li>O problema é frio e cinza, com ruído e falha de sinal. Da virada em diante, tudo fica limpo.</li>
+   </ul>
+  </div>
+  <div class="imgs"><img src="img/F01.jpg" alt="Abertura: mídias em câmera lenta na paleta da marca"><img src="img/F07.jpg" alt="Gestão: corredor de dados na paleta da marca, com a régua das etapas"></div>
+ </div>
+</section>
+
+<section>
+ <div class="kick">02 · Matéria</div>
+ <h2>A perda agora é real</h2>
+ <div class="bloco">
+  <div>
+   <p class="pediu"><b>Você pediu:</b> o gol de 1998 falhando na tela, o contador de integridade ligado à imagem e o chiado que corta seco, em vez da fita solta no vazio.</p>
+   <ul>
+    <li>A fita digital em partículas saiu. Agora a cena mostra o lance do gol falhando na tela, com faixas, cor lavando e chiado.</li>
+    <li>O contador “Integridade do arquivo” cai de 100% para 12% junto com a imagem.</li>
+    <li>A cena termina com a <b>TV de tubo desligando</b>: o quadro fecha numa linha e depois num ponto de luz, com chiado e o som de desligar. O silêncio vem logo em seguida.</li>
+    <li>As cenas artificiais da v1 (salão de telas, ícones 3D) viraram filmagem: mídias em câmera lenta, estádio e torcida, corredor de dados.</li>
+   </ul>
+  </div>
+  <div class="imgs duas"><img src="img/F03.jpg" alt="O gol de 1998 falhando na tela"><img src="img/T-tv.jpg" alt="A TV desligando até um ponto de luz"></div>
+ </div>
+</section>
+
+<section>
+ <div class="kick">03 · Sinal</div>
+ <h2>O símbolo da Media Portal conduz o vídeo</h2>
+ <div class="bloco">
+  <div>
+   <p class="pediu"><b>Você pediu:</b> o núcleo e os arcos da marca no lugar dos círculos genéricos, na ordem núcleo → anel médio → anel externo, com um pulso grave a cada arco e a frase completa.</p>
+   <ul>
+    <li><b>Virada:</b> o ponto de luz da TV acende o núcleo laranja. Os arcos do símbolo se abrem na ordem que você pediu, cada um com um pulso grave.</li>
+    <li>A frase agora vai até o fim: “A segurança da sua mídia começa na gestão do seu acervo”.</li>
+    <li><b>Trocas de etapa:</b> um pulso de arco atravessa a tela e limpa a cena anterior.</li>
+    <li><b>Régua:</b> o ponto da etapa atual se preenche de laranja quando ela começa.</li>
+    <li><b>Números:</b> o padrão gráfico do manual aparece suave ao fundo, com os arcos do símbolo pulsando a cada número.</li>
+    <li><b>Fechamento:</b> os seis pontos da jornada se recolhem no núcleo e o símbolo acende parte por parte.</li>
+   </ul>
+  </div>
+  <div class="imgs"><img src="img/F04.jpg" alt="Virada: o símbolo se monta com núcleo e arcos"><img src="img/F11.jpg" alt="Números com o padrão do símbolo ao fundo"></div>
+ </div>
+</section>
+
+<section>
+ <div class="kick">04 · História</div>
+ <h2>Um arquivo atravessa as seis etapas</h2>
+ <p class="lead">Seguimos a sua ideia: o mesmo gol de 1998 que a busca não encontra no começo passa pelas seis etapas e termina íntegro e no ar.</p>
+ <div class="tabela-wrap"><table class="tabela">
+  <thead><tr><th>Etapa</th><th>Como você imaginou</th><th>Como ficou na v2</th></tr></thead>
+  <tbody>
+   <tr><td>Captura</td><td>O jogo chega e vira arquivo</td><td>Os fluxos de luz convergem numa linha e o <code>final_1998_gol.mp4</code> entra na régua.</td></tr>
+   <tr><td>Produção</td><td>Dois editores cortam o lance juntos</td><td>Dois cursores, Editor A e Editor B, editam o “Lance do gol · 1998” ao mesmo tempo.</td></tr>
+   <tr><td>Gestão</td><td>O arquivo ganha as tags</td><td>As tags “gol · final · 1998” passam pelo corredor de dados e o selo ✓ SEGURO entra em verde.</td></tr>
+   <tr><td>Inteligência</td><td>Mostrar que leva segundos</td><td>A busca encontra “3 cenas em 2 segundos · 98%” e o lance sobe em destaque: “Achou em segundos.”</td></tr>
+   <tr><td>Distribuição</td><td>O gol vai ao ar no playout</td><td>O mesmo arquivo sai para Playout (“Gol 1998 · ao vivo”), OTT e Web.</td></tr>
+   <tr><td>Preservação</td><td>O gol que falhava, agora íntegro</td><td>“Final 1998 · gol íntegro”, guardado em nuvem e local por décadas.</td></tr>
+  </tbody>
+ </table></div>
+</section>
+
+<section>
+ <div class="kick">Texto e legendas</div>
+ <h2>Os seis acertos de texto</h2>
+ <div class="tabela-wrap"><table class="tabela">
+  <thead><tr><th>Onde</th><th>Sua nota</th><th>Na v2</th></tr></thead>
+  <tbody>
+   <tr><td class="n">Fita</td><td>Título e legenda diferentes</td><td><span class="tag t-ok">feito</span> Tela e legenda dizem o mesmo: “Manter tudo seguro é o desafio.”</td></tr>
+   <tr><td class="n">Virada</td><td>A frase parava no meio</td><td><span class="tag t-ok">feito</span> “…começa na gestão do seu acervo.”</td></tr>
+   <tr><td class="n">IA</td><td>“IA offline” passava rápido</td><td><span class="tag t-ok">feito</span> A cena ganhou tempo e diz “IA offline · o acervo não sai de casa”.</td></tr>
+   <tr><td class="n">Números</td><td>“+100 mi” repetia a ideia</td><td><span class="tag t-ok">feito</span> “+100 mi · ativos gerenciados”.</td></tr>
+   <tr><td class="n">Números</td><td>Legenda com 2 números, tela com 4</td><td><span class="tag t-ok">feito</span> Os mesmos três números na tela e na fala: +18 anos, +100 mi, 100% brasileira.</td></tr>
+   <tr><td class="n">Quem confia</td><td>Logos eram caixas vazias</td><td><span class="tag t-voce">com você</span> Entraram os logos reais de TV Cultura, Sesc SP, Novo Tempo e EPTV. Sem autorização, a linha sai.</td></tr>
+  </tbody>
+ </table></div>
+ <p class="nota">A legenda continua palavra por palavra, agora sincronizada com a fala do narrador: a frase aparece clara e cada palavra fica forte no instante em que é dita.</p>
+</section>
+
+<section>
+ <div class="kick">Ritmo e som</div>
+ <h2>Mais respiro na virada</h2>
+ <div class="tabela-wrap"><table class="tabela">
+  <thead><tr><th>Bloco</th><th>v1</th><th>Sua proposta</th><th>v2</th></tr></thead>
+  <tbody>
+   <tr><td>Problema</td><td class="n">12 s</td><td class="n">11 s</td><td class="n">11,2 s</td></tr>
+   <tr><td>Virada</td><td class="n">4 s</td><td class="n">5 s</td><td class="n">5,0 s</td></tr>
+   <tr><td>Seis etapas</td><td class="n">23 s</td><td class="n">22 s</td><td class="n">22,5 s</td></tr>
+   <tr><td>Números</td><td class="n">8 s</td><td class="n">5 s</td><td class="n">7,2 s</td></tr>
+   <tr><td>Final</td><td class="n">7 s</td><td class="n">7 s</td><td class="n">9,0 s</td></tr>
+   <tr><td><b>Total</b></td><td class="n">54 s</td><td class="n">~50 s</td><td class="n">54,9 s</td></tr>
+  </tbody>
+ </table></div>
+ <div class="bloco" style="margin-top:16px">
+  <div>
+   <ul>
+    <li><b>Números e final:</b> ficaram acima da sua proposta porque a fala é mais longa que a tela. “São mais de 18 anos e mais de 100 milhões de ativos gerenciados, com tecnologia 100% brasileira” leva 8,6 s, e a assinatura final, 5,7 s. Para chegar a ~50 s, dá para encurtar essas duas falas. Me diga se prefere assim.</li>
+    <li><b>Som:</b> o problema tem chiado e falha de sinal até a TV desligar. A virada tem um pulso grave a cada arco. A trilha corta junto com o nome Media Portal no final, como você imaginou para o último pulso.</li>
+    <li>A trilha foi composta para o vídeo e acompanha os atos: tensa no problema, abre na virada.</li>
+    <li>As trocas da última parte (preservação → números → logo) são um túnel de anéis azul e laranja, que fecha uma cena e abre a próxima.</li>
+   </ul>
+  </div>
+  <div class="imgs"><img src="img/T-tunel.jpg" alt="Transição em túnel entre os números e o logo"></div>
+ </div>
+</section>
+
+<section>
+ <div class="kick">Fechamento e CTA</div>
+ <h2>Logo oficial fechando a jornada</h2>
+ <div class="bloco">
+  <div>
+   <p class="pediu"><b>Você pediu:</b> o logo oficial, reto e sem perspectiva; os seis pontos da jornada antes do logo; um botão que leve a algum lugar.</p>
+   <ul>
+    <li>Os seis pontos da jornada acendem em volta e se recolhem no núcleo.</li>
+    <li>O símbolo oficial acende parte por parte: núcleo, arco interno e arco externo. Depois desliza e revela o nome MEDIA PORTAL. Tudo reto, sem girar nem inclinar.</li>
+    <li>Em seguida entram o botão “Descubra sua jornada” e o endereço mediaportal.com.br, digitado.</li>
+    <li>O fundo do fechamento é claro, como na referência do site, com o logo nas cores oficiais. Você tinha sugerido o logo branco; se preferir o fundo escuro com logo branco, é uma troca simples.</li>
+   </ul>
+  </div>
+  <div class="imgs"><img src="img/F12.jpg" alt="Fechamento com logo oficial, botão e endereço"></div>
+ </div>
+</section>
+
+<section>
+ <div class="kick">As 12 cenas</div>
+ <h2>A v2 inteira em quadros</h2>
+ <div class="cenas">
+  <div class="cena"><img src="img/F01.jpg" alt=""><div><b>F01</b>Caos <span>· mídias em câmera lenta</span></div></div>
+  <div class="cena"><img src="img/F02.jpg" alt=""><div><b>F02</b>Busca <span>· 0 resultados</span></div></div>
+  <div class="cena"><img src="img/F03.jpg" alt=""><div><b>F03</b>Perda <span>· o gol falhando</span></div></div>
+  <div class="cena"><img src="img/F04.jpg" alt=""><div><b>F04</b>Virada <span>· o símbolo se monta</span></div></div>
+  <div class="cena"><img src="img/F05.jpg" alt=""><div><b>F05</b>Captura</div></div>
+  <div class="cena"><img src="img/F06.jpg" alt=""><div><b>F06</b>Produção</div></div>
+  <div class="cena"><img src="img/F07.jpg" alt=""><div><b>F07</b>Gestão</div></div>
+  <div class="cena"><img src="img/F08.jpg" alt=""><div><b>F08</b>Inteligência <span>· achou em segundos</span></div></div>
+  <div class="cena"><img src="img/F09.jpg" alt=""><div><b>F09</b>Distribuição</div></div>
+  <div class="cena"><img src="img/F10.jpg" alt=""><div><b>F10</b>Preservação</div></div>
+  <div class="cena"><img src="img/F11.jpg" alt=""><div><b>F11</b>Números</div></div>
+  <div class="cena"><img src="img/F12.jpg" alt=""><div><b>F12</b>Marca <span>· CTA</span></div></div>
+ </div>
+</section>
+
+<section>
+ <div class="kick">Com você</div>
+ <h2>O que preciso para fechar</h2>
+ <div class="pend"><ul>
+  <li><b>Aprovar a v2</b>, ou me mandar os ajustes. Com o seu OK eu sigo para o corte de 15 s e o vertical, e o Fabio valida o final.</li>
+  <li><b>Logos de clientes:</b> autorização de TV Cultura, Sesc SP, Novo Tempo e EPTV. Sem ela, a linha “Quem confia” sai.</li>
+  <li><b>Destino do botão:</b> a página de “Descubra sua jornada”, que você ia definir com o Matheus.</li>
+  <li><b>Duração:</b> manter 55 s ou encurtar as falas dos números e do fechamento para ficar perto de 50 s.</li>
+ </ul></div>
+</section>
+
+<footer>Media Portal · vídeo institucional animado · v2 · produção Ricardo Almeida · versão anterior em <a href="../v1/">v1/</a></footer>
+</div>
+</body>
+</html>
